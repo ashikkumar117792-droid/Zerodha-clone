@@ -92,12 +92,23 @@ npm start
 The backend server will start using Nodemon.
 ### 3. Setup Dashboard
 
-Open another terminal:
+Open a new terminal:
 
 ```bash
 cd dashboard
 npm install
+```
+
+Start the dashboard:
+
+```bash
 npm start
+```
+
+To create a production build:
+
+```bash
+npm run build
 ```
 
 ### 4. Setup Frontend
