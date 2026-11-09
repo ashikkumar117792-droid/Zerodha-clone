@@ -1,14 +1,15 @@
 # Zerodha Clone
 
-A full-stack stock trading platform UI inspired by Zerodha. This project is built to practice frontend development, backend APIs, database integration, and stock market dashboard functionality.
+A full-stack stock trading platform clone inspired by Zerodha. This project is built to understand and practice full-stack web development using React.js, Node.js, Express.js, and MongoDB.
 
 ## 🚀 Features
 
 ### Frontend
+- React-based user interface
 - Landing page
 - About, Pricing, Products and Support pages
 - Signup page
-- Responsive user interface
+- Navigation using React Router
 
 ### Trading Dashboard
 - Holdings dashboard
@@ -16,25 +17,31 @@ A full-stack stock trading platform UI inspired by Zerodha. This project is buil
 - Orders section
 - Watchlist
 - Funds section
-- Stock data display
+- Stock market data visualization
+- Charts using Chart.js
 
 ### Backend
-- REST API using Node.js and Express.js
+- REST APIs using Node.js and Express.js
 - MongoDB database integration
-- Mongoose models for Holdings, Orders and Positions
-- API for adding sample holdings
+- Mongoose models
+- Authentication-related packages
+- API handling using Axios
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| React.js | Frontend |
+| React.js | Frontend development |
 | JavaScript | Programming language |
 | Node.js | Backend runtime |
 | Express.js | Backend framework |
 | MongoDB | Database |
 | Mongoose | Database modeling |
-| HTML & CSS | UI development |
+| Axios | API requests |
+| React Router | Page navigation |
+| Material UI | UI components |
+| Chart.js | Data visualization |
+| CSS | Styling |
 
 ## 📁 Project Structure
 
@@ -47,13 +54,16 @@ Zerodha-Clone/
 │   │   ├── OrdersModel.js
 │   │   └── PositionsModel.js
 │   ├── index.js
-│   └── package.json
+│   ├── package.json
+│   └── .env
 │
 ├── dashboard/
+│   ├── public/
 │   ├── src/
 │   └── package.json
 │
 ├── fronted/
+│   ├── public/
 │   ├── src/
 │   └── package.json
 │
@@ -62,14 +72,19 @@ Zerodha-Clone/
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the repository
+### Prerequisites
+- Node.js and npm
+- MongoDB database
+- Git
+
+### 1. Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd Zerodha-Clone
 ```
 
- ### 2. Setup Backend
+### 2. Setup Backend
 
 ```bash
 cd backend
@@ -89,7 +104,6 @@ Start the backend server:
 npm start
 ```
 
-The backend server will start using Nodemon.
 ### 3. Setup Dashboard
 
 Open a new terminal:
@@ -97,15 +111,10 @@ Open a new terminal:
 ```bash
 cd dashboard
 npm install
-```
-
-Start the dashboard:
-
-```bash
 npm start
 ```
 
-To create a production build:
+For production build:
 
 ```bash
 npm run build
@@ -121,13 +130,15 @@ npm install
 npm start
 ```
 
-*Note: Run the frontend commands according to the scripts defined in each app's package.json.*
+For production build:
 
-## 🗄️ Database
+```bash
+npm run build
+```
 
-MongoDB is used to store application data.
+## 🗄️ Database Models
 
-The project includes Mongoose models for:
+The project includes MongoDB models for:
 
 - Holdings
 - Orders
@@ -135,7 +146,7 @@ The project includes Mongoose models for:
 
 ## 🎯 Project Objective
 
-The main objective of this project is to gain practical experience in full-stack web development by building a stock trading platform interface with React, Node.js, Express.js and MongoDB.
+The objective of this project is to gain practical experience in full-stack web development by building a stock trading platform interface with frontend, backend, database integration, API development, and dashboard functionality.
 
 ## 👨‍💻 Author
 
@@ -146,3 +157,5 @@ GitHub: [ashikkumar117792-droid](https://github.com/ashikkumar117792-droid)
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
+
+**Disclaimer:** This is an educational project inspired by Zerodha. It is not an official Zerodha application and does not provide real trading or investment services.
