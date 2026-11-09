@@ -69,7 +69,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd Zerodha-Clone
 ```
 
-### 2. Setup Backend
+ ### 2. Setup Backend
 
 ```bash
 cd backend
@@ -83,12 +83,13 @@ PORT=3002
 MONGO_URL=your_mongodb_connection_string
 ```
 
-Start the backend:
+Start the backend server:
 
 ```bash
-node index.js
+npm start
 ```
 
+The backend server will start using Nodemon.
 ### 3. Setup Dashboard
 
 Open another terminal:
